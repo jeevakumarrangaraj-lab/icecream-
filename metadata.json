@@ -1,0 +1,6 @@
+{
+  "name": "Scoop Studio",
+  "description": "Immersive 3D product website for Scoop Studio featuring real-time WebGL inspection, Draco-compressed GLB support, and GSAP scroll choreography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
